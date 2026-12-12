@@ -1,13 +1,27 @@
 body{
   padding: 25px;
   text-align: center;
+  background-color: #022B3B;
+  color: white;
+  font-family: "Cinzel", serif;
 
 }
-#first-box, #second-box, #third-bpx{
+h1, h2{
+  color: white;
+}
+h1{
+  font-size: 3em;
+}
+#first-box, #second-box, #third-box{
   width: 33%;
   margin: .2em;
-  padding: 0%;
+  border: 2px double ;
+  border-radius: 10px;
+  border-color: #207791;
+  padding: 2px;
 }
+
+/*make the cards appear in flex*/
 #outer-box{
   justify-content: center;
   display: flex;
@@ -22,8 +36,36 @@ td{
 }
 table{
   align-self: center;
-  margin-left: 16%;
+  margin: auto;
+  margin-bottom: 4px;
 }
 #card-note{
   text-align: left;
+}
+table, th, td {
+  border: 1px solid #207791;
+}
+th{
+  color: white;
+}
+b {
+  color: #207791;
+}
+#note{
+  color: white;
+}
+
+
+/* making the website responsive*/
+@media (max-width: 990px) {
+  #outer-box{
+    flex-direction: column;
+  }
+  #first-box, #second-box, #third-box{
+    width: auto;
+  }
+  table{
+    margin: auto;
+  }
+  
 }
